@@ -1,0 +1,2 @@
+4b93505df68e3b706f5e04a1c05c8529d674fb539507967085d10e3c6b1f23c9  firmware/blackpill_f411ce_bench.bin
+c0c863f49f29bd6cd733b9148a4d8cb8fb783d21721e1b56716f7227199ccba0  firmware/blackpill_f411ce_bench.elf

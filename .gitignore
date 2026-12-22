@@ -1,0 +1,16 @@
+# Build artifacts
+.pio/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+install/
+log/
+artifacts/*.csv
+artifacts/*.json
+artifacts/*.log
+
+# Local secrets and machine-specific settings
+.env
+*.local.yaml

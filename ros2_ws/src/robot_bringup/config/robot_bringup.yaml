@@ -1,0 +1,10 @@
+robot_bridge:
+  ros__parameters:
+    serial_port: "/dev/ttyACM0"
+    baud: 115200
+    wheel_base_m: 0.22
+    max_wheel_speed_m_s: 0.5
+    command_period_s: 0.05
+    # Keep false for initial ROS 2 bring-up. Use the bench console to arm the
+    # actuator-disabled Stage-1 firmware. Reassess before enabling real motors.
+    auto_arm: false
